@@ -1,13 +1,22 @@
 ## Wallpaper finder
-- A wallpaper finder websote where u can find wallpaper of your choice and download it in just one click in 4k resoulation.
+- A wallpaper finder is a website where u can find wallpaper of your choice and download it in just one click in 4k resoulation.
 ## Insturcation
-- Visit the website and find the wallpaper of your choice click on the image to download in 4K.
-## Details
-- I have many wallpaper here related to different themes.
-- Click on the image to download.
+- Visit the website browse through wallpaper click on the wallpaper u like and download it in 4k.
+- Website live link = [Open Wallpaper Finder](https://wallpaper-finder.razzugamers123.workers.dev/)
+## Requirement 
+- A modern browser such as (Chrome,Brave,Safari,Firefox)
+- Vs code if want to edit the code
+## Idea
+- I got the idea for this project is that there any many wallpaper download website but they are hard to download the wallpaper thats why i created wallpaper finder where u can download any wallpaper in one click.
+## AI-disclosure
+- I didnt used any ai for this project i did everything all by myself.
+## Tech stack
+- Engine:Vs code
+- Programming languages: HTML5,CSS3 and JavaScript
 
 ## Problems that i faced
 - I faced problems in CSS for positioning i solved it it was simple and i tried to make it so simple.
+- I forget the tags during the dev of project and i searched from google
 
 ## Some images of the website
 
