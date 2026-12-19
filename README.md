@@ -25,5 +25,6 @@
 <img width="1892" height="887" alt="Screenshot 2026-12-19 160331" src="https://github.com/user-attachments/assets/0c61c29b-bf64-4520-b262-0d9176d6b316" />
 
 - I used HTML,CSS for this project.
-
+## Updates!!
+- Added animation to the website as u scroll.
 ## Thanks
