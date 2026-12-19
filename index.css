@@ -1,4 +1,7 @@
 
+body {
+    background-color: black;
+}
 * {
     margin: 0px;
     min-height: auto;
@@ -204,6 +207,37 @@ p {
     }
 }
 
-body {
+.doomsday {
     animation: fadeIn 1.5s linear;
+}
+.doomsday {
+    animation: scrolling linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+}
+@keyframes scrolling {
+    from {
+        opacity: 0;
+        transform: translateX(-150px);
+    }
+    to {
+        opacity: 1;
+                transform: translateX(0px);
+
+    }
+}
+.cars {
+    animation: scrolls linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+}
+@keyframes scrolls {
+    from {
+        opacity: 0;
+        transform: translateX(150px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
 }
