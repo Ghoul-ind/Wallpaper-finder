@@ -1,0 +1,209 @@
+
+* {
+    margin: 0px;
+    min-height: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.bar {
+    display: inline;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: linear-gradient(to right,black, darkblue, green)
+}
+.logo {
+    height: 70px;
+    box-shadow: 0 0px 0px;
+}
+.WallpaperFindertitle {
+    font-size: 1.5rem;
+    font-family: 'honk', 'Arial Narrow', Arial, sans-serif;
+}
+.input-field  {
+    height: 25px;
+    width: 500px;
+    border-radius: 16px;
+    opacity: 0.5;
+    margin: 15px;
+    border: none;
+    text-align: center;
+}
+.submitinputbtn {
+    opacity: 0.5;
+    height: 25px;
+    border-radius: 5px;
+    border: none;
+}
+.themechangebtn {
+    
+    height: 25px;
+    border-radius: 10px;
+    justify-content: right;
+    
+}
+
+.herosection {
+    
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    background: linear-gradient(to right,black)
+}
+.titleheading {
+    margin: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    color: white; 
+    font-size: 40px;
+    font-family: 'Climate crisis', Courier, monospace;
+}
+.wallpapertitlehero {
+    margin: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: lightblue;
+    font-size: 30px;
+    font-family: 'Honk', Courier, monospace;
+    }
+.heroimg {
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px;
+    border-radius: 6px;
+   
+}
+.heroimage {
+    justify-content: space-evenly;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    background: linear-gradient(to left , darkblue , black)
+    
+    
+}
+.heroimage:hover {
+     transform: scale(1.05);
+}
+.doomsday:hover {
+    transform: scale(1.05);
+}
+.cars:hover {
+    transform: scale(1.05);
+}
+.bestchoicetitle {
+
+    font-size: 50px;
+    text-align: center;
+    justify-content: center;
+    font-family: 'Protest Guerrilla', Courier, monospace;
+}
+
+.doomsday {
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    background: linear-gradient(to right, rgb(40, 82, 40) ,rgb(24, 46, 24) , darkgreen) darkgreen;
+}
+.categoryfinder {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: space-evenly;
+    background-color: darkslategray;
+    
+}
+.spacecategoryimg,.doomsdaycategoryimg,.carscategoryimg {
+    border-radius: 16px;
+   
+    
+}
+.spacelink,.doomsdaylink,.carslink {
+
+    background-color: lightcyan;
+    border-radius: 10px;
+    font-size: 30px;
+    margin: 5px;
+    
+    width: 250px;
+    text-decoration: none;
+    
+}
+.ghoulpickstitle {
+    margin: 60px;
+    font-size:25px;
+    font-family: 'Bebas Neue',Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+.memberofhc {
+    color: brown;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 60px;
+    font-family: 'Bebas Neue', Courier, monospace;
+
+}
+.cars {
+     justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    background: linear-gradient(to left, black , grey)
+    
+}
+
+
+.madebyghoul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    margin: 55px;
+    font-size: 30px;
+    color: darkcyan;
+    font-family:  'Bebas Neue', serif;
+}
+img:hover {
+    transform: scale(1.5);
+    box-shadow: 0 100px 100px black;
+}
+img {
+    box-shadow: 0 5px 20px black;
+    
+}
+p {
+    text-shadow: 0 10px 20px black;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        background-color: black;
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+    to {
+        transform: translateY(20);
+    }
+}
+
+body {
+    animation: fadeIn 1.5s linear;
+}
